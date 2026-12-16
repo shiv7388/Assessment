@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+# API keys saved by the AI Settings page - never commit
+key.env
+.key.env.*
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+node_modules/
+frontend/dist/
+results/*
+!results/.gitkeep
